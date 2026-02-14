@@ -23,6 +23,7 @@
     body {
         margin: 0;
         background-color: var(--body-bg-color);
+        height: 100vh;
     }
 
     img {
@@ -32,4 +33,13 @@
 
 /* ===================== Components layer ================================ */
 @layer components {
+    .wrapper {
+        display: flex;
+        justify-content: center;
+    }
+    .card {
+        background-color: var(--card-bg-color);
+        width: 380px;
+        height: 260px;
+    }
 }
